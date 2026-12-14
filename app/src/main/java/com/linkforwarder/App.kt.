@@ -1,0 +1,11 @@
+ package com.linkforwarder
+
+import android.app.Application
+import com.linkforwarder.data.AppGraph
+
+class App : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        AppGraph.init(this)
+    }
+}
